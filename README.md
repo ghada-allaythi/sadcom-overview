@@ -53,32 +53,36 @@ Built for **internal audit departments** in Saudi organizations. Primary roles i
 | Agentic AI | LangGraph workflows, multi-provider LLMs |
 
 ---
-My role — Project Manager & Backend Developer
+## My role — Project Manager & Backend Developer
 
-Project management
-Led planning and delivery for a four-member team using a Hybrid Agile–Waterfall methodology
-Managed scope, timeline, and risk in ClickUp and Microsoft Project
-Coordinated integration between the backend and frontend workstreams
+## Project management
 
-Backend development
-Designed the database schema in Supabase
-Developed backend services in Flask
-Built the REST API layer connecting 15+ application interfaces to the backend
-Implemented role-based access control across the four roles listed above
+- Led planning and delivery for a four-member team using a Hybrid Agile–Waterfall methodology
+- Managed scope, timeline, and risk in ClickUp and Microsoft Project
+- Coordinated integration between the backend and frontend workstreams
 
-Integration and verification
-Integrated the Next.js frontend with the Flask backend across the full application
-Verified that business logic behaved correctly and consistently across modules and user roles
-Carried out integration testing to confirm end-to-end workflows functioned as specified
+## Backend development
+- Designed the database schema in Supabase
+- Developed backend services in Flask
+- Built the REST API layer connecting 15+ application interfaces to the backend
+- Implemented role-based access control across the four roles listed above
 
-Scope note: The agentic AI layer — LangGraph workflows and LLM integration — was built by other members of the team. My contribution covered project management, backend architecture, database design, the REST API layer, role-based access control, frontend–backend integration, and verification of business logic.
+## Integration and verification
+- Integrated the Next.js frontend with the Flask backend across the full application
+- Verified that business logic behaved correctly and consistently across modules and user roles
+- Carried out integration testing to confirm end-to-end workflows functioned as specified
 
----
-
-Team
-
-Ghada Allaythi , Rafal Fakera, Lougin Alghamdi, Sara Altalhi 
-
-Supervisor: Dr. Hind Almisbahi
+** Scope note: The agentic AI layer — LangGraph workflows and LLM integration — was built by other members of the team. My contribution covered project management, backend architecture, database design, the REST API layer, role-based access control, frontend–backend integration, and verification of business logic** 
 
 ---
+
+## Team
+
+- Ghada Allaythi 
+- Rafal Fakera
+- Lougin Alghamdi
+- Sara Altalhi 
+
+**Supervisor: Dr. Hind Almisbahi**
+
+
